@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUIZ</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="container">
+
+   
+    <div class="container1">
+      <h1>Awesome quiz Application</h1>
+      <div id="timer"></div>
+      <br>
+    </div>
+    <div class="quiz-content">
+      <h2 id="question"> </h2>
+      <div id="options"></div>
+    </div>
+
+    <p id="quesnum">1 of 5 Questions</p>
+
+    <button id="nxt-btn">Next Que</button>
+  </div>
+
+ <div id="result" style="display:none;">
+  <h2>Quiz Completed!</h2>
+  <p id="finalScore"></p>
+  <button onclick="restartQuiz()">Restart Quiz</button>
+</div>
+
+ 
+  <script src="./index.js"></script>
+</body>
+
+</html>

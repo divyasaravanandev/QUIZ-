@@ -1,0 +1,66 @@
+body{
+ 
+    background: linear-gradient(to right,#f666f3,#feb47b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: Arial,sans-serif;
+    
+
+}
+
+.container{
+ 
+    position: relative;
+    border-radius: 15px;
+    text-align: center;
+    height: 90vh;
+    width: 100%;
+   
+}
+
+
+#nxt-btn{
+    display: inline-block;
+    background-color: blue;
+    cursor: pointer;
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    position: absolute;
+    right:500px;
+    top:350px;
+ 
+}
+
+#timer{
+    position: absolute;
+    top: 15px;
+   right:400px;
+   font-weight: bold;
+   color: red;
+}
+#quesnum{
+    position: absolute;
+   top: 350px;
+   left: 400px;
+}
+.heading{
+    font-size: 20px;
+    position: absolute;
+}
+.quiz-content{
+    text-align: center;
+   
+}
+#options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+
